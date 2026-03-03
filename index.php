@@ -35,7 +35,7 @@
 </article>
     </main>
     <footer>
-        <p>&copy;27/02/2026-Desenvolvido por Nataly Pereira</p>
+        <p>&copy; <?php echo date('Y'); ?> - Desenvolvido por Nataly Pereira</p>
     </footer>
 
 </body>
